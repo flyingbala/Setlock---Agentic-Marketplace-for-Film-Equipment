@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "kind": "setlock-transcript",
+  "seed": 260017,
+  "listingId": "arri-alexa-mini-lf",
+  "brief": {
+    "shootDays": 2,
+    "maxBudgetPerDay": 2800,
+    "daysUntilShoot": 6,
+    "notes": "Stage prep the morning prior. Two 10-hour days."
+  },
+  "rules": {
+    "maxAutonomousDailyRate": 2600,
+    "maxDepositPct": 20,
+    "minCancelHours": 48,
+    "autoHoldDeals": true
+  },
+  "status": "needs_approval",
+  "escalated": false,
+  "summary": "Daily rate $2,664 is over the $2,600 cap (the lower of the brief and the max autonomous rate), so a human has to approve it.",
+  "vendorReason": "Vendor: counter $2,664/day, floor $2,220 (counter +$877).",
+  "offer": {
+    "dailyRate": 2664,
+    "totalRate": 5328,
+    "depositPct": 20,
+    "nonRefundable": false,
+    "cancelHours": 48,
+    "extraFees": 0
+  },
+  "transcript": [
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: seeded run 260017. Dispatched ARRI Alexa Mini LF Package for 2 days, shoot in 6 days. walk-away $2,600 (cap $2,600, the lower of the $2,800 brief and the $2,600 rule; no comparable listing in Cameras within 15% of $2,450). Notes: \"Stage prep the morning prior. Two 10-hour days.\""
+    },
+    {
+      "round": 1,
+      "actor": "Vendor Agent (CineGear Burbank)",
+      "role": "vendor",
+      "tone": "warn",
+      "action": "counter",
+      "text": "Vendor: counter $2,675/day, floor $2,220 (counter +$899).",
+      "scores": {
+        "silence": -5360,
+        "counter": 898.6,
+        "ask": 2675,
+        "flagRisk": 0.19,
+        "surchargeEv": 0
+      },
+      "offer": {
+        "dailyRate": 2675,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: target $2,340 this round. walk-away $2,600 (cap $2,600, the lower of the $2,800 brief and the $2,600 rule; no comparable listing in Cameras within 15% of $2,450). Vendor ask $2,675 is above the walk-away, so I counter instead of accepting.",
+      "scores": {
+        "cap": 2600,
+        "walkAway": 2600,
+        "batna": 0,
+        "target": 2340,
+        "vendorDaily": 2675
+      },
+      "offer": {
+        "dailyRate": 2340,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 2,
+      "actor": "Vendor Agent (CineGear Burbank)",
+      "role": "vendor",
+      "tone": "warn",
+      "action": "counter",
+      "text": "Vendor: counter $2,672/day, floor $2,220 (counter +$893).",
+      "scores": {
+        "silence": -5360,
+        "counter": 892.6,
+        "ask": 2672,
+        "flagRisk": 0.19,
+        "surchargeEv": 0
+      },
+      "offer": {
+        "dailyRate": 2672,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 2,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: target $2,470 this round. walk-away $2,600 (cap $2,600, the lower of the $2,800 brief and the $2,600 rule; no comparable listing in Cameras within 15% of $2,450). Vendor ask $2,672 is above the walk-away, so I counter instead of accepting.",
+      "scores": {
+        "cap": 2600,
+        "walkAway": 2600,
+        "batna": 0,
+        "target": 2470,
+        "vendorDaily": 2672
+      },
+      "offer": {
+        "dailyRate": 2470,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 3,
+      "actor": "Vendor Agent (CineGear Burbank)",
+      "role": "vendor",
+      "tone": "warn",
+      "action": "counter",
+      "text": "Vendor: counter $2,667/day, floor $2,220 (counter +$883).",
+      "scores": {
+        "silence": -5360,
+        "counter": 882.6,
+        "ask": 2667,
+        "flagRisk": 0.19,
+        "surchargeEv": 0
+      },
+      "offer": {
+        "dailyRate": 2667,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 3,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: target $2,600 this round. walk-away $2,600 (cap $2,600, the lower of the $2,800 brief and the $2,600 rule; no comparable listing in Cameras within 15% of $2,450). Vendor ask $2,667 is above the walk-away, so I counter instead of accepting.",
+      "scores": {
+        "cap": 2600,
+        "walkAway": 2600,
+        "batna": 0,
+        "target": 2600,
+        "vendorDaily": 2667
+      },
+      "offer": {
+        "dailyRate": 2600,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 4,
+      "actor": "Vendor Agent (CineGear Burbank)",
+      "role": "vendor",
+      "tone": "warn",
+      "action": "counter",
+      "text": "Vendor: counter $2,664/day, floor $2,220 (counter +$877).",
+      "scores": {
+        "silence": -5360,
+        "counter": 876.6,
+        "ask": 2664,
+        "flagRisk": 0.19,
+        "surchargeEv": 0
+      },
+      "offer": {
+        "dailyRate": 2664,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 4,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "warn",
+      "action": "escalate",
+      "text": "Coordinator: not holding. Daily rate $2,664 is over the $2,600 cap (the lower of the brief and the max autonomous rate), so a human has to approve it. walk-away $2,600 (cap $2,600, the lower of the $2,800 brief and the $2,600 rule; no comparable listing in Cameras within 15% of $2,450).",
+      "scores": {
+        "cap": 2600,
+        "walkAway": 2600,
+        "batna": 0,
+        "target": 2600,
+        "vendorDaily": 2664
+      }
+    }
+  ],
+  "committed": 0
+}

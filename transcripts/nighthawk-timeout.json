@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "setlock-transcript",
+  "seed": 260017,
+  "listingId": "nighthawk-sound-kit",
+  "brief": {
+    "shootDays": 1,
+    "maxBudgetPerDay": 820,
+    "daysUntilShoot": 3,
+    "notes": ""
+  },
+  "rules": {
+    "maxAutonomousDailyRate": 2600,
+    "maxDepositPct": 20,
+    "minCancelHours": 48,
+    "autoHoldDeals": true
+  },
+  "status": "unresponsive",
+  "escalated": false,
+  "summary": "Nighthawk Sound did not answer before the 8s response deadline. No funds were held.",
+  "vendorReason": "Vendor: utilization 99% and this package is overbooked; going silent (answer EV +$3, silence EV +$627).",
+  "offer": {
+    "dailyRate": 0,
+    "totalRate": 0,
+    "depositPct": 0,
+    "nonRefundable": false,
+    "cancelHours": 0,
+    "extraFees": 0
+  },
+  "transcript": [
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: seeded run 260017. Dispatched Production Sound Mixer & Boom Kit for 1 day, shoot in 3 days. walk-away $820 (cap $820, the lower of the $820 brief and the $2,600 rule; no comparable listing in Audio within 15% of $820)."
+    },
+    {
+      "round": 1,
+      "actor": "Vendor Agent (Nighthawk Sound)",
+      "role": "vendor",
+      "tone": "block",
+      "action": "silent",
+      "text": "Vendor: utilization 99% and this package is overbooked; going silent (answer EV +$3, silence EV +$627).",
+      "scores": {
+        "silence": 626.67,
+        "counter": 2.57,
+        "ask": 901,
+        "flagRisk": 0.22,
+        "surchargeEv": 0
+      }
+    },
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "block",
+      "action": "escalate",
+      "text": "Coordinator: no vendor message before the 8s response deadline. Stopped with $0 committed."
+    }
+  ],
+  "committed": 0
+}
