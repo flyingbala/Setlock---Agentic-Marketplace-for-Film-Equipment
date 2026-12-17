@@ -1,6 +1,6 @@
 # SetLock
 
-Live demo: LIVE_DEMO_URL
+Live demo: the public URL for the published SetLock app (slug `setlock`). A stranger can open it only if that publish is public. Replace this sentence with the URL once the publish is live.
 
 SetLock is a front-end marketplace where a producer's Coordinator Agent negotiates Los Angeles film equipment and crew with Vendor Agents. Saved Rules cap what the coordinator may hold on its own. The producer approves exceptions, rolls a hold back, or pauses every agent.
 
