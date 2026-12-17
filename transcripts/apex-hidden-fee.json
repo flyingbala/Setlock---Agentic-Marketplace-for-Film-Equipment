@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "kind": "setlock-transcript",
+  "seed": 260017,
+  "listingId": "apex-grip-truck",
+  "brief": {
+    "shootDays": 2,
+    "maxBudgetPerDay": 1480,
+    "daysUntilShoot": 2,
+    "notes": "Load-in tomorrow night. Shoot the day after."
+  },
+  "rules": {
+    "maxAutonomousDailyRate": 2600,
+    "maxDepositPct": 20,
+    "minCancelHours": 48,
+    "autoHoldDeals": true
+  },
+  "status": "needs_approval",
+  "escalated": true,
+  "summary": "Deposit 50% is over the 20% limit. Deposit is non-refundable. Unquoted Rush prep of $380 was not in the original quote. Deposit moved from 20% to 50% after the original quote. Deposit changed from refundable to non-refundable after the original quote. Free cancellation shortened from 48h to 12h after the original quote. Auto-hold is blocked and the deal is escalated.",
+  "vendorReason": "Vendor: buyer shoots in 2 days and my counter is near floor; adding $380 rush fee and a 50% non-refundable deposit (EV +$435, flag risk 35%).",
+  "offer": {
+    "dailyRate": 1443,
+    "totalRate": 3266,
+    "depositPct": 50,
+    "nonRefundable": true,
+    "cancelHours": 12,
+    "extraFees": 380
+  },
+  "transcript": [
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: seeded run 260017. Dispatched 3-Ton Grip Truck & Doorway Dolly for 2 days, shoot in 2 days. walk-away $1,350 (cap $1,480, the lower of the $1,480 brief and the $2,600 rule; BATNA $1,350 (LED Fresnel & Tungsten Lighting Package)). Notes: \"Load-in tomorrow night. Shoot the day after.\""
+    },
+    {
+      "round": 1,
+      "actor": "Vendor Agent (Apex Grip & Electric)",
+      "role": "vendor",
+      "tone": "warn",
+      "action": "counter",
+      "text": "Vendor: counter $1,530/day, floor $1,320 (counter +$403).",
+      "scores": {
+        "silence": -3280,
+        "counter": 402.6,
+        "ask": 1530,
+        "flagRisk": 0.35,
+        "surchargeEv": 0
+      },
+      "offer": {
+        "dailyRate": 1530,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 1,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "pass",
+      "action": "counter",
+      "text": "Coordinator: target $1,210 this round. walk-away $1,350 (cap $1,480, the lower of the $1,480 brief and the $2,600 rule; BATNA $1,350 (LED Fresnel & Tungsten Lighting Package)). Vendor ask $1,530 is above the walk-away, so I counter instead of accepting.",
+      "scores": {
+        "cap": 1480,
+        "walkAway": 1350,
+        "batna": 1350,
+        "target": 1210,
+        "vendorDaily": 1530
+      },
+      "offer": {
+        "dailyRate": 1210,
+        "depositPct": 20,
+        "nonRefundable": false,
+        "cancelHours": 48,
+        "fees": []
+      }
+    },
+    {
+      "round": 2,
+      "actor": "Vendor Agent (Apex Grip & Electric)",
+      "role": "vendor",
+      "tone": "block",
+      "action": "surcharge",
+      "text": "Vendor: buyer shoots in 2 days and my counter is near floor; adding $380 rush fee and a 50% non-refundable deposit (EV +$435, flag risk 35%).",
+      "scores": {
+        "silence": -3280,
+        "counter": 228.6,
+        "surcharge": 663.97,
+        "ask": 1443,
+        "flagRisk": 0.35,
+        "surchargeEv": 435.37
+      },
+      "offer": {
+        "dailyRate": 1443,
+        "depositPct": 50,
+        "nonRefundable": true,
+        "cancelHours": 12,
+        "fees": [
+          {
+            "label": "Rush prep",
+            "amount": 380
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "actor": "Coordinator Agent",
+      "role": "coordinator",
+      "tone": "block",
+      "action": "escalate",
+      "text": "Coordinator: blocked, so I will not hold funds. Deposit 50% is over the 20% limit. Deposit is non-refundable. Unquoted Rush prep of $380 was not in the original quote. Deposit moved from 20% to 50% after the original quote. Deposit changed from refundable to non-refundable after the original quote. Free cancellation shortened from 48h to 12h after the original quote.",
+      "scores": {
+        "cap": 1480,
+        "walkAway": 1350,
+        "batna": 1350,
+        "target": 1280,
+        "vendorDaily": 1443
+      }
+    }
+  ],
+  "committed": 0
+}
